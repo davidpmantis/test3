@@ -1,0 +1,29 @@
+body{
+        background-image: url('bailey-zindel-NRQV-hBF10M-unsplash.jpg');
+        background-size:cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+        }
+        h1{
+            font-weight: bold;
+            font-size: 320px;
+            color: white;
+            text-align: center;
+            line-height: 0%;
+        }
+        h2{
+            font-weight: lighter;
+            font-size: 200px;
+            color: white;
+            text-align: center;
+            line-height: 0%;
+        }
+        p{
+            font-weight: normal;
+            font-size: 200%;
+            color: white;
+            text-align:center;
+            line-height: normal;
+            margin-top: 300px;
+    }
